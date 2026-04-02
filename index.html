@@ -670,7 +670,7 @@ function applySamsungData(d) {
     const steps = d.steps;
     const el = document.getElementById('metric-steps');
     el.textContent = steps.toLocaleString();
-    el.className = 'metric-value ' + (steps>=10000?'c-green':steps>=7000?'c-amber':'c-red');
+    el.className = 'metric-value ' + (steps>=7000?'c-green':steps>=5000?'c-amber':'c-red');
   }
 }
 
